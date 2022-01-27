@@ -1,4 +1,7 @@
 # 한세대학교 IT학부 스터디 그룹
+__한세대학교 1, 2, 3, 4학년 학생이 참여하여 공부하고 공유하는 공간입니다.
+***
+
 ## 2021-2022년 겨울방학(자율 주제, 제 1회 IT 학부 스터디형 팀 프로젝트 해커톤)
  * [1조 스터디 저장소](https://github.com/cheomuk/studyNodeJs/wiki)
  * [2조 스터디 저장소](https://github.com/chungstar/hansei-study2/wiki)
