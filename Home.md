@@ -3,9 +3,9 @@ _한세대학교 1, 2, 3, 4학년 학생이 참여하여 **공유**하고 **공�
 ***
 
 ## 2021-2022년 겨울방학(자율 주제, 제 1회 IT 학부 스터디형 팀 프로젝트 해커톤)
- * [1조 스터디 저장소 (**박현호** 강예성 김해인 서은영 안호빈)](https://github.com/cheomuk/studyNodeJs/wiki) &nbsp; &nbsp; [PPT](https://github.com/hansei-it/study/blob/hansei-it/cd/doc/PPT/1%EC%A1%B0%20PPT.pptx) &nbsp; &nbsp; [[vlog]](https://youtu.be/N-FhpT4GHGY)
+ * [1조 스터디 저장소 (**박현호** 강예성 김해인 서은영 안호빈)](https://github.com/cheomuk/studyNodeJs/wiki) &nbsp; &nbsp; [PPT](https://github.com/hansei-it/study/blob/hansei-it/cd/doc/PPT/1%EC%A1%B0%20PPT.pdf) &nbsp; &nbsp; [[vlog]](https://youtu.be/N-FhpT4GHGY)
  * [2조 스터디 저장소 (**정현규** 김민정 오태경 임송재 이경환)](https://github.com/chungstar/hansei-study2/wiki)  &nbsp; &nbsp; [PPT](https://github.com/hansei-it/study/blob/hansei-it/cd/doc/PPT/2%EC%A1%B0%20PPT.pdf) &nbsp; &nbsp; [[vlog]](https://youtu.be/UyR5XlCDUTw)
- * [3조 스터디 저장소 (**이미지** 강혜미 송승준 정윤미 차정석)](https://github.com/LEEMIJIimage/-3-/wiki)  &nbsp; &nbsp; [PPT](https://github.com/hansei-it/study/blob/hansei-it/cd/doc/PPT/3%EC%A1%B0%20PPT.pptx) &nbsp; &nbsp; [[vlog]](https://www.youtube.com/watch?v=-AA-YYElM6M)
+ * [3조 스터디 저장소 (**이미지** 강혜미 송승준 정윤미 차정석)](https://github.com/LEEMIJIimage/-3-/wiki)  &nbsp; &nbsp; [PPT](https://github.com/hansei-it/study/blob/hansei-it/cd/doc/PPT/3%EC%A1%B0%20PPT.pdf) &nbsp; &nbsp; [[vlog]](https://www.youtube.com/watch?v=-AA-YYElM6M)
 ## 2020-2021년 겨울방학(OpenCV 라이브러리, 영상처리와 컴퓨터비전)
  * [1조 스터디 저장소](https://github.com/Agratos/opencv-study-group1/wiki)
  * [2조 스터디 저장소](https://github.com/minho0315/OpenCV-study-group2/wiki)
