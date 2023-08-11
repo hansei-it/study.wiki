@@ -36,8 +36,7 @@
 
 ## 2. xUnit.net 유닛 테스트 첫 실행<a id="id2"/>
 - 준비 : xunit과 xunit.runner.visualstudio를 설치.
-![image](https://github.com/netgong/HISH/assets/45029173/bc505174-a7a1-41ac-971d-f0772b69134c)
-![image](https://github.com/netgong/HISH/assets/45029173/0187f8ba-421a-4cc8-abfc-5d9b8fe2a512)
+![image](https://github.com/hansei-it/study/assets/65518577/d0facf62-5daf-401e-b3e7-27895efa9dea)
 
   ### A. 단순한 계산프로그램 유닛 테스트
 - SUT(System Under Test) 코드(실제 테스트 대상이 되는 코드)
