@@ -10,7 +10,7 @@
 1. 시스템 테스트(엔드 투 엔드)
    - 최종 사용자의 관점에서 검증
    - 모든 외부 애플리케이션을 포함해 시스템 전체를 테스트
-### 좋은 테스트(추천 도서: [Unit Testing](https://www.yes24.com/Product/Goods/104084175))
+### 좋은 테스트
 1. 회귀 방지 : 버그를 최대한 방지
 1. 리팩터링 내성 : 메인 코드를 수정(리팩터링)해도 테스트는 깨지지 않아야 함
 1. 빠른 피드백 : 테스트는 빠르게 실행되어야 함
@@ -531,6 +531,158 @@ public class DeviceControllerTests
         mockTemperatureSensor.Verify(sensor => sensor.Connect(), Times.Once);
         mockTemperatureSensor.Verify(sensor => sensor.WriteData(42.0), Times.Once);
         mockTemperatureSensor.Verify(sensor => sensor.Disconnect(), Times.Once);
+    }
+}
+```
+## 7. xunit assert 메소드
+#### 1. Assert.Equal(expected, actual)
+* 기대하는 값(expected)과 실제 값(actual)이 같은지 확인합니다.
+#### 2. Assert.NotEqual(expected, actual)
+* 기대하는 값과 실제 값이 다른지 확인합니다.
+#### 3. Assert.True(expression)
+* 특정 표현식이 참(true)인지 확인합니다.
+#### 4. Assert.False(expression)
+*특정 표현식이 거짓(false)인지 확인합니다.
+#### 5. Assert.Null(object)
+* 특정 객체가 null인지 확인합니다.
+#### 6. Assert.NotNull(object)
+* 특정 객체가 null이 아닌지 확인합니다.
+#### 7. Assert.Same(expected, actual)
+* 두 개의 객체가 동일한 객체인지 확인합니다.
+#### 8. Assert.NotSame(expected, actual)
+* 두 개의 객체가 서로 다른 객체인지 확인합니다.
+#### 9. Assert.Contains(expectedSubstring, actualString)
+* 문자열이 특정 부분 문자열을 포함하는지 확인합니다.
+#### 10. Assert.DoesNotContain(expectedSubstring, actualString)
+* 문자열이 특정 부분 문자열을 포함하지 않는지 확인합니다.
+#### 11. Assert.Throws<T>(testCode)
+* 지정한 예외 타입 T가 발생하는지 확인합니다.
+#### 12. Assert.ThrowsAny<T>(exceptionTypes, testCode)
+* 여러 종류의 예외 중 상속관계가 있는 어떤 예외가 발생하는지 확인합니다.
+#### 13. Assert.InRange(actual, low, high)
+* 이 특정 범위 내에 있는지 확인합니다.
+#### 14. Assert.NotInRange(actual, low, high)
+* 값이 특정 범위 밖에 있는지 확인합니다.
+
+```c#
+using Xunit;
+
+public class AssertExamples
+{
+    [Fact]
+    public void Example_Assert_Equal()
+    {
+        // 1. Assert.Equal: 기대하는 값과 실제 값이 같은지 확인합니다.
+        int expected = 10;
+        int actual = 10;
+        Assert.Equal(expected, actual);
+    }
+
+    [Fact]
+    public void Example_Assert_NotEqual()
+    {
+        // 2. Assert.NotEqual: 기대하는 값과 실제 값이 다른지 확인합니다.
+        int expected = 5;
+        int actual = 7;
+        Assert.NotEqual(expected, actual);
+    }
+
+    [Fact]
+    public void Example_Assert_True()
+    {
+        // 3. Assert.True: 특정 표현식이 참인지 확인합니다.
+        bool condition = true;
+        Assert.True(condition);
+    }
+
+    [Fact]
+    public void Example_Assert_False()
+    {
+        // 4. Assert.False: 특정 표현식이 거짓인지 확인합니다.
+        bool condition = false;
+        Assert.False(condition);
+    }
+
+    [Fact]
+    public void Example_Assert_Null()
+    {
+        // 5. Assert.Null: 특정 객체가 null인지 확인합니다.
+        object obj = null;
+        Assert.Null(obj);
+    }
+
+    [Fact]
+    public void Example_Assert_NotNull()
+    {
+        // 6. Assert.NotNull: 특정 객체가 null이 아닌지 확인합니다.
+        object obj = new object();
+        Assert.NotNull(obj);
+    }
+
+    [Fact]
+    public void Example_Assert_Same()
+    {
+        // 7. Assert.Same: 두 객체가 동일한 객체인지 확인합니다.
+        object obj1 = new object();
+        object obj2 = obj1;
+        Assert.Same(obj1, obj2);
+    }
+
+    [Fact]
+    public void Example_Assert_NotSame()
+    {
+        // 8. Assert.NotSame: 두 객체가 서로 다른 객체인지 확인합니다.
+        object obj1 = new object();
+        object obj2 = new object();
+        Assert.NotSame(obj1, obj2);
+    }
+
+    [Fact]
+    public void Example_Assert_Contains()
+    {
+        // 9. Assert.Contains: 문자열이 특정 부분 문자열을 포함하는지 확인합니다.
+        string actual = "Hello, world!";
+        string expectedSubstring = "world";
+        Assert.Contains(expectedSubstring, actual);
+    }
+
+    [Fact]
+    public void Example_Assert_DoesNotContain()
+    {
+        // 10. Assert.DoesNotContain: 문자열이 특정 부분 문자열을 포함하지 않는지 확인합니다.
+        string actual = "Hello, world!";
+        string unexpectedSubstring = "goodbye";
+        Assert.DoesNotContain(unexpectedSubstring, actual);
+    }
+
+    [Fact]
+    public void Example_Assert_Throws()
+    {
+        // 11. Assert.Throws: 특정 예외가 발생하는지 확인합니다.
+        Assert.Throws<DivideByZeroException>(() => { int result = 5 / 0; });
+    }
+
+    [Fact]
+    public void Example_Assert_ThrowsAny()
+    {
+        // 12. Assert.ThrowsAny: 여러 예외 중 상속관계의 어떤 예외가 발생하는지 확인합니다.
+        Assert.ThrowsAny<Exception>(() => { int result = 5 / 0; });
+    }
+
+    [Fact]
+    public void Example_Assert_InRange()
+    {
+        // 13. Assert.InRange: 값이 특정 범위 내에 있는지 확인합니다.
+        int actual = 10;
+        Assert.InRange(actual, 5, 15);
+    }
+
+    [Fact]
+    public void Example_Assert_NotInRange()
+    {
+        // 14. Assert.NotInRange: 값이 특정 범위 밖에 있는지 확인합니다.
+        int actual = 20;
+        Assert.NotInRange(actual, 5, 15);
     }
 }
 ```
