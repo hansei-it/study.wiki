@@ -5,10 +5,10 @@
 1. 람다식
 1. 익명 형식(var)
 ## 참조 사이트
-1. [LINQ 개요](https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/)
-1. [LINQ 쿼리 식과 LINQ 메소드 비교](https://learn.microsoft.com/ko-kr/dotnet/csharp/programming-guide/concepts/linq/standard-query-operators-overview#query-expression-syntax-table)
-1. [LINQ to Objects](https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/query-a-collection-of-objects)
-1. [LINQ to Objects 메소드 정리](https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/query-a-collection-of-objects#classification-table)
+1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/" target="_blink"> [LINQ 개요] </a>
+1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/programming-guide/concepts/linq/standard-query-operators-overview#query-expression-syntax-table" target="_blink">[LINQ 쿼리 식과 LINQ 메소드 비교]</a>
+1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/query-a-collection-of-objects" target="_blink">[LINQ to Objects]</a>
+1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/query-a-collection-of-objects#classification-table" target="_blink">[LINQ to Objects 메소드 정리]</a>
 
 ***
 ## 0. LINQ 문법의 종류
@@ -19,5 +19,28 @@
 * LINQ to Objects는 **IEnumerable<T> 형식**을 기반으로 동작하므로 ***우리는 이 형식이 중요!***
 ## 1. LINQ 문법 사용 방법
 1. LINQ 쿼리 식
-1. LINQ 메소드
+```C#
+    // LINQ 대상 데이터 집합
+    int[] array = { 97, 92, 81, 60, 25 };
 
+    // 1. LINQ 쿼리 식
+    IEnumerable<int> query =
+        from n in array
+        where n > 50
+        orderby n
+        select n;
+
+    foreach (var n in query)
+        Console.Write(n + " ");
+    Console.WriteLine();
+```
+2. LINQ 메소드
+```C#
+    // 2. LINQ 메소드
+    IEnumerable<int> query = array
+        .Where(n => n > 50)
+        .OrderBy(n => n)
+        .Select(n => n);
+```
+결과
+`60 81 92 97`
