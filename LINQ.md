@@ -5,10 +5,10 @@
 1. 람다식
 1. 익명 형식(var)
 ## 참조 사이트
-1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/" target="_blink"> [LINQ 개요] </a>
-1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/programming-guide/concepts/linq/standard-query-operators-overview#query-expression-syntax-table" target="_blink">[LINQ 쿼리 식과 LINQ 메소드 비교]</a>
-1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/query-a-collection-of-objects" target="_blink">[LINQ to Objects]</a>
-1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/query-a-collection-of-objects#classification-table" target="_blink">[LINQ to Objects 메소드 정리]</a>
+1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/" target="_blank"> [LINQ 개요] </a>
+1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/programming-guide/concepts/linq/standard-query-operators-overview#query-expression-syntax-table" target="_blank">[LINQ 쿼리 식과 LINQ 메소드 비교]</a>
+1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/query-a-collection-of-objects" target="_blank">[LINQ to Objects]</a>
+1. <a href="https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/query-a-collection-of-objects#classification-table" target="_blank">[LINQ to Objects 메소드 정리]</a>
 
 ***
 ## 0. LINQ 문법의 종류
