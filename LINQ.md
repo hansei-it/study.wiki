@@ -38,7 +38,7 @@ public static Enumerable
    var obj = new { Name = "홍길동", Age = 20 };
    Console.WriteLine(obj);
 ```
-**4. Func<> 딜리케이트와 람다식**
+**4. Func<> 딜리게이트와 람다식**
 ```c#
     static void Main(string[] args)
     {
