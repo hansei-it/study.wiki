@@ -324,5 +324,5 @@ AsParallel 사용
       ```
    - `Repeat`: 지정된 값을 지정된 횟수만큼 반복하여 컬렉션을 생성합니다.
        ```csharp
-       IEnumerable<string> helloWorlds=Enumerable.Repeat("Hello World!",3);
+       IEnumerable<string> helloWorlds=Enumerable.Repeat("Hello World!",3); //{Hello World!, Hello World!, Hello World!}
        ```
