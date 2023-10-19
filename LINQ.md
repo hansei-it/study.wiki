@@ -91,8 +91,7 @@ public static Enumerable
         Console.Write(n + " ");
     Console.WriteLine();
 ```
-결과
-`60 81 92 97`
+결과 `60 81 92 97`
 
 [LINQ 메소드 참조](https://learn.microsoft.com/ko-kr/dotnet/csharp/linq/query-a-collection-of-objects#classification-table)
 
@@ -114,8 +113,129 @@ public static Enumerable
     }
 ```
 #### 2) 소스와 다른 결과 형식(기본 형식)
+```c#
+class Student
+{
+    public string Name { get; set; }
+    public int Age { get; set; }
+}
+class Program
+{
+    static void Main()
+    {
+        // 학생 목록 생성
+        List<Student> students = new List<Student>
+        {
+            new Student { Name = "Alice", Age = 20 },
+            new Student { Name = "Bob", Age = 22 },
+            new Student { Name = "Charlie", Age = 21 },
+            new Student { Name = "David", Age = 23 }
+        };
+
+        IEnumerable<string> studentNames = students.Select(student => student.Name);
+
+        // Student => string
+        Console.WriteLine("학생 이름:");
+        foreach (string name in studentNames)
+            Console.WriteLine(name);
+    }
+}
+```
+
+결과 `학생 이름:
+Alice
+Bob
+Charlie
+David`
+
+#### 3) 소스와 다른 결과 형식(익명 생성 형식)
+```c#
+class Student
+{
+    public string Name { get; set; }
+    public int Age { get; set; }
+}
+class Program
+{
+    static void Main()
+    {
+        // 학생 목록 생성
+        List<Student> students = new List<Student>
+        {
+            new Student { Name = "Alice", Age = 20 },
+            new Student { Name = "Bob", Age = 22 },
+            new Student { Name = "Charlie", Age = 21 },
+            new Student { Name = "David", Age = 23 }
+        };
+
+        var subQuery = students
+            .Select(st => new { Key=st.Name+st.Age, st.Name, st.Age});
+
+        // Student => {key, Name, Age} 형태의 익명 타입 
+        Console.WriteLine("학생 이름:");
+        foreach (var item in subQuery)
+            Console.WriteLine($"{item}");
+    }
+}
+```
+결과:
+```
+학생 이름:
+{ Key = Alice20, Name = Alice, Age = 20 }
+{ Key = Bob22, Name = Bob, Age = 22 }
+{ Key = Charlie21, Name = Charlie, Age = 21 }
+{ Key = David23, Name = David, Age = 23 }
+```
 
 ## 3. LINQ 병렬처리를 위한 AsParallel() 메소드
 [[LINQ 병렬처리 참조]](https://learn.microsoft.com/ko-kr/dotnet/api/system.linq.parallelenumerable?view=net-7.0)
+```c#
+class Program
+{
+    static void Main()
+    {
+        // 정수 배열 생성 (예: 1부터 1,000,000까지의 정수)
+        int[] numbers = Enumerable.Range(1, 10_000_000).ToArray();              
 
+        // AsParallel을 사용하지 않은 경우
+        Console.WriteLine("AsParallel 사용하지 않음");
+        Stopwatch sequentialWatch = new Stopwatch();
+        sequentialWatch.Start();
+
+        var resultSequential = numbers
+            .Select(n => n.ToString())
+            .ToArray();
+
+        sequentialWatch.Stop();
+        Console.WriteLine($"처리 시간: {sequentialWatch.ElapsedMilliseconds}ms");
+
+        // AsParallel을 사용한 경우
+        Console.WriteLine("AsParallel 사용");
+        Stopwatch parallelWatch = new Stopwatch();
+        parallelWatch.Start();
+
+        var resultParallel = numbers.AsParallel()
+            .Select(n => n.ToString())
+            .ToArray();
+
+        parallelWatch.Stop();
+        Console.WriteLine($"처리 시간: {parallelWatch.ElapsedMilliseconds}ms\n");
+
+        // 결과 비교
+        Console.WriteLine($"순차 처리 결과 개수: {resultSequential.Length}");
+        Console.WriteLine($"병렬 처리 결과 개수: {resultParallel.Length}");
+    }
+}
+```
+
+결과:
+```
+AsParallel 사용하지 않음
+처리 시간: 2294ms
+AsParallel 사용
+처리 시간: 984ms
+
+순차 처리 결과 개수: 10000000
+병렬 처리 결과 개수: 10000000
+```
 ...
