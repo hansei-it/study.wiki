@@ -1,6 +1,13 @@
 # 한세대학교 IT학부 스터디 그룹
 _한세대학교 1, 2, 3, 4학년 학생이 참여하여 **공유**하고 **공부**하는 **공간**입니다._
 ***
+## 2024년 2학기 함께 만드는 실용 SW 비교과프로그램( 일정관리 웹-프론트+백엔드 웹 개발 스터)
+ * [스터디 저장소 (FrontEnd : 이일호(react), 박성현(html), 신승준(html), 전성재(html), 조상현(html) ||
+BackEnd : 한시원, 유재웅 )](https://github.com/Si-1-Han/2024Scheduler/wiki/) &nbsp; &nbsp; 
+
+## 2024년 1학기 함께 만드는 실용 SW 비교과프로그램('ESP32로 만드는 IoT 월드 with 아두이노 IDE 2' 책 스터)
+ * [스터디 저장소 (**한시원** 신승준 전성재 이일호 조상현 박성현 유재웅 )](https://github.com/KimIl0207/Hansei_SW/wiki) &nbsp; &nbsp; 
+
 ## 2023년 여름방학(인스타그램 클론 코딩, 자율스터디-공조)
  * [스터디 저장소 (**강혜미** 신창석 이상혁 김성훈 김효성 )](https://github.com/Teddysir/InstaClone) &nbsp; &nbsp; 
 
