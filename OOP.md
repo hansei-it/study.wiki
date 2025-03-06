@@ -277,19 +277,76 @@ class Car {
 
 ***
 
-## 10. 프로그래밍 기본 원칙
-1. **KISS(Keep It Simple and Stupid)** : 최대한 간단하게 코딩하라.
-2. **YAGNI(You Aren't Gonna Need It)** : 지금 필요하지 않는 기능은 설계하지 말고 코딩하지 마라.
-3. **DRY(Don't Repeat Yourself)** : 중복 코드를 작성하지 마라.
-4. **LoD(Law of Demeter)** : 높은 응집도, 낮은 결합도를 위해 객체는 자신의 메소드, 매개변수 메소드, 내부 생성 객체의 메소드만 호출해야 한다.
+## 10. 생각하고 공부하고 실천하기
 
-## 11. 객체지향 설계 원칙
-- SOLID 원칙
-1. **Single Responsibility Principle(SRP)** : 단일 책임 원칙(하나의 클래스, 모듈은 하나의 책임을 가져야 한다.)
-1. **Open-Closed Printciple(OCP)** : 개방 폐쇄 원칙(확장에는 열려있고 변경에는 닫혀 있어야 한다.)
-1. **Liskov Substitution Printciple(LSP)** : 리스코프 치환 원칙(계약에 따른 설계 : 자식 객체는 부모 타입의 모든 기능을 따라야 한다.)
-1. **Interface Segregation printciple(ISP)** : 인터페이스 분리 원칙(클라이언트 자신이 사용하는 인터페이스(메소드)에만 의존해야 한다.)
-1. **Dependency Inversion Principle(DIP)** : 의존 역전의 원칙(고수준 모듈은 저수준 모듈에 의존해서는 안 된다.)
+- 즐거운 코딩?
+
+- 좋은 코딩?
+
+- 행복한 코딩?
+<br>
+
+1. 어떤 코드가 쉬운 코드인가?
+2. 어떤 코드가 가독성이 좋은가?
+3. 어떤 코드가 확장성과 수정이 쉬운가?
+4. 어떤 코드가 재사용성이 좋은가?
+5. 어떤 코드가 유연한 코드인가?
+6. 어떤 코드가 유지 관리가 좋은가?
+7. 어떤 코드가 좋은 코드인가?
+<br>
+
+- 간결성(simplicity)
+- 확장성(scalability)
+- 명확성(clarity)
+- 높은 응집도와 낮은 결합도(high cohesion loose coupling)
+- 가독성(readability)
+- 재사용성(reusability)
+- 유연성(flexiblility)
+- 유지 보수성(maintainability)
+- 테스트 용이성(testability)
+- 안정성(stability)
+<br>
+
+- 프로그래밍 기본 원칙
+  1. **KISS(Keep It Simple and Stupid)** : 최대한 간단하게 코딩하라.
+  2. **YAGNI(You Aren't Gonna Need It)** : 지금 필요하지 않는 기능은 설계하지 말고 코딩하지 마라.
+  3. **DRY(Don't Repeat Yourself)** : 중복 코드를 작성하지 마라.
+  4. **LoD(Law of Demeter)** : 높은 응집도, 낮은 결합도를 위해 객체는 자신의 메소드, 매개변수 메소드, 내부 생성 객체의 메소드만 호출해야 한다.
+<br>
+
+- 객체지향 설계 원칙(SOLID)
+  1. **Single Responsibility Principle(SRP)** : 단일 책임 원칙(하나의 클래스, 모듈은 하나의 책임을 가져야 한다.)
+  1. **Open-Closed Printciple(OCP)** : 개방 폐쇄 원칙(확장에는 열려있고 변경에는 닫혀 있어야 한다.)
+  1. **Liskov Substitution Printciple(LSP)** : 리스코프 치환 원칙(계약에 따른 설계 : 자식 객체는 부모 타입의 모든 기능을 따라야 한다.)
+  1. **Interface Segregation printciple(ISP)** : 인터페이스 분리 원칙(클라이언트 자신이 사용하는 인터페이스(메소드)에만 의존해야 한다.)
+  1. **Dependency Inversion Principle(DIP)** : 의존 역전의 원칙(고수준 모듈은 저수준 모듈에 의존해서는 안 된다.)
+<br>
+
+- 디자인 패턴(Design Patterns)
+  1. 전략 패턴(Strategy)
+  2. 템플릿 메서드 패턴(Template Method)
+  3. 커맨드 패턴(Command)
+  4. 원형 패턴(Prototype)
+  5. 상태 패턴(State) 
+  6. 데코레이터 패턴(Decorator)
+  7. 옵저버 패턴(Observer)
+  8. 미디에이터 패턴(Mediator)
+  9. 퍼사드 패턴(Facade)
+  10. 추상 팩토리 패턴(Abstract Factory)
+  11. 프록시 패턴(Proxy)
+  12. 어댑터 패턴(Adapter)
+  13. 컴포지트 패턴(Composite)
+  14. 이터레이터 패턴(Iterator)
+  15. 싱글턴 패턴(Singleton)
+  16. 팩토리 메서드 패턴(Factory Method)
+  17. 브릿지 패턴(Bridge)
+  18. 비지터 패턴(Visitor)
+  19. 책임 연쇄 패턴(Chain of Responsiblility)
+  20. 메멘토 패턴(Memento)
+
+
+<br>
+
 
 
 
