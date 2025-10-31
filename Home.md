@@ -1,6 +1,12 @@
 # 한세대학교 IT학부 스터디 그룹
 _한세대학교 1, 2, 3, 4학년 학생이 참여하여 **공유**하고 **공부**하는 **공간**입니다._
 ***
+## 2025년 2학기 전공 학습 동아리 ‘한세 벗’ 프로그램(한세대 교육혁신원 지원)
+ * [[1조 - 종합서버구축](https://github.com/chuawj/hansei_server_study/wiki)] - **최현준**/채유빈/최성현 
+ * [[2조 - Unity 엔진 및 C# 프로그래밍 공부](https://github.com/jeongpaljack/2025study_2team_public/wiki)] - **이정혁**/김수찬/박준환/오지민
+ * [[3조 - 백앤드에 모든것!](https://github.com/Potato-Back10)] - **김태남**/조상현/조민기/이유진/박지훈
+ * [[4조 - 웹 프로그래밍](https://github.com/Webprogramming-4)] - **이지연**/양지우/김예은
+ * [[5조 - 프론트엔드](https://github.com/Yeram9286/frontstudy_5team/wiki)] - **김예람**/정소영/정예림/김혜연
 
 ## 2025년 1학기 S/W 개발자를 꿈꾸며( 비교과프로그램 )
  * [스터디 저장소 5개팀 각 주제 선정후 진행](https://github.com/DevOpsSociety) &nbsp; &nbsp; 
