@@ -36,4 +36,3 @@ BackEnd : 한시원, 유재웅 )](https://github.com/Si-1-Han/2024Scheduler/wiki
  * [3조 스터디 저장소](https://github.com/chloe73/openCV/wiki)
 
 ***
-[![loadmap](https://github.com/hansei-it/study/blob/hansei-it/cd/Image/IT%ED%95%99%EB%B6%80SW%ED%95%99%EC%8A%B5%EC%B6%94%EC%B2%9C%EB%A1%9C%EB%93%9C%EB%A7%B5v0.5.png)](https://github.com/hansei-it/study/blob/hansei-it/cd/Image/IT%ED%95%99%EB%B6%80SW%ED%95%99%EC%8A%B5%EC%B6%94%EC%B2%9C%EB%A1%9C%EB%93%9C%EB%A7%B5v0.5.png)
